@@ -1,0 +1,17 @@
+[package]
+name = "loop-video"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Loop an MP4 end-to-end N times into a new file (pure Rust, no ffmpeg)."
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+comp-cat-rs = "0.5"
+mp4-merge = "0.1.11"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = "warn"
+needless_pass_by_value = "warn"
+manual_map = "warn"
